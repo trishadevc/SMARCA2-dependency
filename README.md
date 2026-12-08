@@ -37,4 +37,4 @@ Open 'SMARCA2-dependency.ipynb' in CoCalc using the R kernel and run all cells i
 6. Create the boxplot of SMARCA2 gene effect by SMARCA4 status. 
 
 ## AI use
-AI (Claude) was used to help troubleshoot errors I got in my code, as well as make my boxplot more clean. The chat history and implementation plan are in 'ai_docs/'
+AI (Claude) was used to help troubleshoot errors I got in my code, as well as make my boxplot more clean. The implementation plan (Implementation Plan.md) and AI chat histories (Plot and error troubleshooting - Claude.pdf, R Wilcoxon test - Claude.pdf) are in the main folder of this repo.
