@@ -34,7 +34,8 @@ Open 'SMARCA2-dependency.ipynb' in CoCalc using the R kernel and run all cells i
 3. Positive control: KRAS dependency in KRAS hotspot mutant lines (G12/G13/Q61)
 4. Main test: Wilcoxon test of SMARCA2 gene effect (mutant vs. wild-type).
 5. Lineage control: linear model (SMARCA2 ~ SMARCA4_status + OncotreeLineage) to compare mutant and WT lines from the same type of tissue. 
-6. Create the boxplot of SMARCA2 gene effect by SMARCA4 status. 
+6. Create the boxplot of SMARCA2 gene effect by SMARCA4 status.
+7. The boxplot (Figure 1 in the write-up) is output by the last cell of SMARCA2-dependency.ipynb, shown directly in the notebook.
 
 ## AI use
 AI (Claude) was used to help troubleshoot errors I got in my code, as well as make my boxplot more clean. The implementation plan (Implementation Plan.md) and AI chat histories (Plot and error troubleshooting - Claude.pdf, R Wilcoxon test - Claude.pdf) are in the main folder of this repo.
